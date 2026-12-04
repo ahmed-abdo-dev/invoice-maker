@@ -1,0 +1,25 @@
+{
+  "number": "",
+  "issue_date": "2026-12-05",
+  "due_date": "2026-12-19",
+  "currency": "EGP",
+  "tax_rate": 14,
+  "discount": 0,
+  "seller": {
+    "name": "Ahmed Abdo",
+    "address": "Minya, Egypt",
+    "email": "ahmedabdo.dev@proton.me"
+  },
+  "client": {
+    "name": "Cairo Coffee Roasters",
+    "address": "12 Talaat Harb St, Cairo",
+    "email": "accounts@example.com"
+  },
+  "items": [
+    {"description": "Clean and standardise 4 monthly sales exports (Excel)", "quantity": 4, "unit_price": 350},
+    {"description": "Python script that merges the exports into one report", "quantity": 1, "unit_price": 1800},
+    {"description": "One training session for the team, 90 minutes", "quantity": 1.5, "unit_price": 400, "unit": "hours"}
+  ],
+  "notes": "Payment within 14 days of the invoice date.",
+  "payment_details": "Bank transfer. Ask for the account details if you need them again."
+}

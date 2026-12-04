@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice INV-0001</title>
+<style>
+  :root { color-scheme: light; }
+  body { font-family: "Segoe UI", Arial, "Noto Sans Arabic", sans-serif; color: #111827; margin: 0; padding: 24px; }
+  .sheet { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 28px; letter-spacing: 2px; margin: 0 0 4px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #6b7280; margin: 24px 0 6px; }
+  .meta { color: #6b7280; font-size: 13px; }
+  .parties { display: flex; gap: 32px; margin: 24px 0 8px; }
+  .party { flex: 1; font-size: 13px; line-height: 1.5; }
+  .party .label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #6b7280; margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+  thead th { background: #f3f4f6; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #6b7280; }
+  .num { text-align: right; white-space: nowrap; }
+  table.totals { width: 300px; margin-left: auto; margin-top: 12px; }
+  table.totals th { text-align: left; font-weight: normal; color: #6b7280; }
+  table.totals tr.total th, table.totals tr.total td { color: #111827; font-weight: bold; border-top: 1px solid #111827; }
+  p { font-size: 13px; line-height: 1.6; margin: 4px 0; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <h1>INVOICE</h1>
+  <div class="meta">Invoice INV-0001 &middot; Issued 2026-12-05 &middot; Due 2026-12-19</div>
+  <div class="parties">
+    <div class="party"><div class="label">From</div><div>Ahmed Abdo</div><div>Minya, Egypt</div><div>ahmedabdo.dev@proton.me</div></div>
+    <div class="party"><div class="label">Bill to</div><div>Cairo Coffee Roasters</div><div>12 Talaat Harb St, Cairo</div><div>accounts@example.com</div></div>
+  </div>
+  <table>
+    <thead><tr><th>Description</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr></thead>
+    <tbody><tr><td>Clean and standardise 4 monthly sales exports (Excel)</td><td class='num'>4</td><td class='num'>350.00 EGP</td><td class='num'>1,400.00 EGP</td></tr><tr><td>Python script that merges the exports into one report</td><td class='num'>1</td><td class='num'>1,800.00 EGP</td><td class='num'>1,800.00 EGP</td></tr><tr><td>One training session for the team, 90 minutes</td><td class='num'>1.5 hours</td><td class='num'>400.00 EGP</td><td class='num'>600.00 EGP</td></tr></tbody>
+  </table>
+  <table class="totals"><tbody><tr class=''><th>Subtotal</th><td class='num'>3,800.00 EGP</td></tr><tr class=''><th>Tax (14%)</th><td class='num'>532.00 EGP</td></tr><tr class='total'><th>Total</th><td class='num'>4,332.00 EGP</td></tr></tbody></table>
+  <h2>Notes</h2><p>Payment within 14 days of the invoice date.</p><h2>Payment details</h2><p>Bank transfer. Ask for the account details if you need them again.</p>
+</div>
+</body>
+</html>
